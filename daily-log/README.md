@@ -2265,3 +2265,20 @@ Today's revision was generated from:
 - Practice explaining the answers
 
 ---
+
+## 21 December 2026
+
+### Topic
+JavaScript
+
+### Revision Material
+
+Today's revision was generated from:
+`interview-questions/javascript.md`
+
+### Focus
+- Review the interview questions
+- Understand the concepts
+- Practice explaining the answers
+
+---
